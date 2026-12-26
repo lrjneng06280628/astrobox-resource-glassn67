@@ -1,0 +1,32 @@
+{
+  "item": {
+    "id": "glassn67",
+    "restype": "res_pack",
+    "name": "玻璃图标包",
+    "description": "# 玻璃图标包 · 小米手环 9 Pro\n\n为小米手环 9 Pro 打造的玻璃风图标主题。34 个应用图标统一圆润玻璃质感，\n动态日历提供主题底图与日期、星期排版。通过 AstroBox 导入 Corona 资源管理，\n选中主题并重载即可生效。\n\n- 主题 ID：glassn67\n- 内容：34 应用图标 + 动态日历主题\n- 安装：AstroBox → Corona 资源管理 → 导入 zip",
+    "preview": [
+      "media/1000105009.webp",
+      "media/1000105010.webp",
+      "media/1000105011.webp"
+    ],
+    "icon": "media/1000104976.webp",
+    "cover": "media/1000104972.webp",
+    "author": [
+      {
+        "name": "bandbbs_3348206",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/玻璃图标包-9Pro.zip",
+      "versionCode": 1
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
